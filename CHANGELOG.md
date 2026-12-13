@@ -1,5 +1,23 @@
 # Changelog
 
+## [0.64.0](https://github.com/scenario-labs/skills/compare/skills-v0.63.2...skills-v0.64.0) (2026-12-13)
+
+
+### Features
+
+* **scenario-comic-creator:** check stories and inspect every cell ([#478](https://github.com/scenario-labs/skills/issues/478)) ([33d575a](https://github.com/scenario-labs/skills/commit/33d575ac02c4143507e13befabf8801e042ccd10))
+* **scenario-happywan-films:** add long-form films on HappyWan ([#505](https://github.com/scenario-labs/skills/issues/505)) ([d468b27](https://github.com/scenario-labs/skills/commit/d468b279650ec64f48e95367af24ea2acda21c80))
+* **scenario-mangaka:** add the manga layer over the comic skill ([#479](https://github.com/scenario-labs/skills/issues/479)) ([77daa5c](https://github.com/scenario-labs/skills/commit/77daa5cf7424e3cf2c6bce8a3fe630ff6fee0b3e))
+* **scenario-playable-ads:** add the detailed build setting ([#481](https://github.com/scenario-labs/skills/issues/481)) ([1f7c905](https://github.com/scenario-labs/skills/commit/1f7c905ab88a42cc59329c5b32d322ad4134ae12))
+* **scenario-playable-ads:** read the gameplay before building ([#480](https://github.com/scenario-labs/skills/issues/480)) ([ba3d15f](https://github.com/scenario-labs/skills/commit/ba3d15f89c37577d588422be907635b0fd86a2f6))
+* **skills:** add After Effects expert tools ([#459](https://github.com/scenario-labs/skills/issues/459)) ([8121d93](https://github.com/scenario-labs/skills/commit/8121d931041935c004842c1dae887417e6110a33))
+* **skills:** publish a manifest of the released skills ([#516](https://github.com/scenario-labs/skills/issues/516)) ([ef3746d](https://github.com/scenario-labs/skills/commit/ef3746d9d93da48f1536df6e6dcfd1d2cbeb6e7a))
+
+
+### Documentation
+
+* **skills:** let a skill name the model it targets ([#517](https://github.com/scenario-labs/skills/issues/517)) ([edfdb54](https://github.com/scenario-labs/skills/commit/edfdb54c8877a87cb049285aa30902652543ab37))
+
 ## [0.63.2](https://github.com/scenario-labs/skills/compare/skills-v0.63.1...skills-v0.63.2) (2026-12-11)
 
 
